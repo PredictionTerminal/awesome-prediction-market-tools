@@ -1,0 +1,12 @@
+name: Report a problem
+description: A dead link, a wrong description or an unsafe tool
+title: "Problem: "
+body:
+  - type: input
+    id: tool
+    attributes: { label: Which tool? }
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes: { label: What's wrong? }
+    validations: { required: true }
