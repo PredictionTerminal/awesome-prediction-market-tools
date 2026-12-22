@@ -6,7 +6,7 @@
 **Links last checked:** December 22, 2026
 <!-- checked:end -->
 
-Links are checked every week and dead tools are removed. Know a tool that belongs here? [Add it](CONTRIBUTING.md).
+Dead tools are removed. Know a tool that belongs here? [Add it](CONTRIBUTING.md).
 
 ## ⭐ Prediction Terminal
 
