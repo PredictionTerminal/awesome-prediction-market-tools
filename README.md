@@ -154,6 +154,7 @@ We build Prediction Terminal and maintain this list. It's a growing selection, n
 - [Kalshi Help Center](https://help.kalshi.com/) - How Kalshi contracts, fees and settlement work.
 - [Polymarket Help Center](https://help.polymarket.com/) - How Polymarket trading and resolution work.
 - [Prediction Market FAQ](https://www.astralcodexten.com/p/prediction-market-faq) - Scott Alexander's long introduction to why these markets work.
+- [Prediction Market Tools](https://www.predictionmarket.tools/) - Directory of prediction market tools, with guides and calculators.
 
 ## 📰 News and newsletters
 
