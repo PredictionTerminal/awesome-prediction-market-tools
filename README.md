@@ -3,7 +3,7 @@
 > A selected list of prediction market tools: venues, research, odds comparison, alerts, trading apps, bots, fees and tax, open source, news and podcasts. Covers Polymarket, Kalshi, Hyperliquid and other venues.
 
 <!-- checked:start -->
-**Links last checked:** December 22, 2026
+**Links last checked:** December 25, 2026
 <!-- checked:end -->
 
 Dead tools are removed. Know a tool that belongs here? [Add it](CONTRIBUTING.md).
