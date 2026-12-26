@@ -133,6 +133,7 @@ We build Prediction Terminal and maintain this list. It's a growing selection, n
 - [PMIP](https://pmip.io/) - Read-only portfolio tracking for Kalshi and Polymarket.
 - [Polyfees](https://polyfees.com/) - Shows what a Polymarket account paid in fees over the last 30 days.
 - [PredictBoox](https://predictboox.com/) - Positions, trade history and a journal for Kalshi and Polymarket.
+- [Probline Kalshi calculator](https://probline.dev/tools/kalshi-calculator) - Turns a Kalshi price into American odds and shows fees, payout and break-even, free with no account.
 - [Whalefax](https://whalefax.com/) - P&L dashboard and US tax reports, run in the browser.
 
 ## 🧰 Open source
