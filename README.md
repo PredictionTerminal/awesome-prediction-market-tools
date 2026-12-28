@@ -83,6 +83,7 @@ We build Prediction Terminal and maintain this list. It's a growing selection, n
 - [Polyseer](https://www.polyseer.xyz/) - Generates a research report from a Polymarket or Kalshi link.
 - [Prediction Bubbles](https://predictionbubbles.net/) - Shows Polymarket and Kalshi activity as a live bubble map.
 - [ProbScout](https://probscout.com/) - Contract research for Polymarket and Kalshi, with paid AI reports.
+- [ROWNDTECH](https://rowndtech.com/) - Shows live airport temperature for Polymarket and Kalshi weather markets, updated every minute, with a paid API.
 - [Token Terminal](https://tokenterminal.com/) - Standardized financial and usage metrics for crypto projects.
 - [Tradytics Probabilities](https://tradytics.com/probabilities) - Compares market chances with options pricing for the S&P 500, Fed, CPI and earnings.
 - [Vultax](https://vultax.com/) - Independent market research and a map of European regulation.
