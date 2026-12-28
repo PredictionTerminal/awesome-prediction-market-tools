@@ -8,9 +8,16 @@ body:
     validations: { required: true }
   - type: input
     id: what
-    attributes: { label: What does it do?, description: One plain sentence. }
+    attributes: { label: "What does it do?", description: One plain sentence. }
     validations: { required: true }
   - type: dropdown
     id: own
-    attributes: { label: Are you connected to it?, options: ["No", "Yes"] }
+    attributes: { label: "Are you connected to it?", options: ["No", "Yes"] }
     validations: { required: true }
+  - type: checkboxes
+    id: star
+    attributes:
+      label: Star
+      options:
+        - label: I've starred this repository
+          required: true

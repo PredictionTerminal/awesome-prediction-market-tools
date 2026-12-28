@@ -7,6 +7,7 @@ Open a pull request that adds one line to `README.md`, or [open an issue](../../
 - It's made for prediction markets, or is widely used for them.
 - It's live and people can use it today. No waitlists or placeholder pages.
 - It says what it does, and doesn't promise profits.
+- You've starred this repository. It helps more people find the tools on it.
 
 You can submit your own tool. You don't need to link back to us, and we don't sell places.
 
@@ -22,4 +23,4 @@ You can submit your own tool. You don't need to link back to us, and we don't se
 
 ## Review
 
-We aim to review submissions weekly. We remove tools that shut down, change purpose or put users at risk. If we decline a tool, we say why.
+We review every submission. We remove tools that shut down, change purpose or put users at risk. If we decline a tool, we say why.
