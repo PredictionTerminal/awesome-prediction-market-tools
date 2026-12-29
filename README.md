@@ -84,6 +84,7 @@ We build Prediction Terminal and maintain this list. It's a growing selection, n
 - [Prediction Bubbles](https://predictionbubbles.net/) - Shows Polymarket and Kalshi activity as a live bubble map.
 - [ProbScout](https://probscout.com/) - Contract research for Polymarket and Kalshi, with paid AI reports.
 - [Token Terminal](https://tokenterminal.com/) - Standardized financial and usage metrics for crypto projects.
+- [TradePick4U Bitcoin Odds](https://www.tradepick4u.com/bitcoin-odds) - Estimates the chance Bitcoin is above a price at a chosen hour, up to 24 hours ahead.
 - [Tradytics Probabilities](https://tradytics.com/probabilities) - Compares market chances with options pricing for the S&P 500, Fed, CPI and earnings.
 - [Vultax](https://vultax.com/) - Independent market research and a map of European regulation.
 
