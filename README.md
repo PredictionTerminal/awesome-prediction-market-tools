@@ -109,6 +109,7 @@ We build Prediction Terminal and maintain this list. It's a growing selection, n
 ## 💻 Trading terminals and apps
 
 - [Betmoar](https://www.betmoar.fun/) - Trading interface for Polymarket.
+- [EVDESK](https://evdesk.ai/) - Trading desk for Kalshi with the full order book, the fee shown before you trade and orders placed in one press (paid, with a 3-day free trial).
 - [Kalshi Pro](https://pro.kalshi.com/) - Kalshi's own workstation, with order books and orders on one screen.
 - [Kreo](https://kreo.app/) - Trading app for Polymarket and Kalshi.
 - [Polycool](https://polycoolapp.com/) - Trades Polymarket from Android and Telegram.
