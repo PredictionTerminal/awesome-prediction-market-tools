@@ -112,6 +112,7 @@ We build Prediction Terminal and maintain this list. It's a growing selection, n
 - [Kalshi Pro](https://pro.kalshi.com/) - Kalshi's own workstation, with order books and orders on one screen.
 - [Kreo](https://kreo.app/) - Trading app for Polymarket and Kalshi.
 - [Polycool](https://polycoolapp.com/) - Trades Polymarket from Android and Telegram.
+- [PolyQuant](https://polyquant.vip/) - Non-custodial Polymarket copy trading: pick a wallet from the board or paste any address, test the copy on paper, then go live within your own limits.
 - [Predict Parity](https://predictparity.com/) - Trades Polymarket, Kalshi, Polymarket US and Hyperliquid from one place.
 - [ProTrade](https://protrade.tech/) - Polymarket terminal with price ladders and hotkeys.
 - [River Markets](https://www.rivermarkets.com/) - Prime brokerage and execution across Kalshi, Polymarket and others.
